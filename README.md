@@ -4,6 +4,8 @@
 
   <p><strong>Leading the way in Proxmox Virtualization & Home Automation.</strong></p>
 
+  <p><a href="https://micklesk.github.io/"><strong>Portfolio · micklesk.github.io</strong></a></p>
+
   <a href="https://ko-fi.com/community_scripts">
     <img src="https://img.shields.io/badge/Support_the_Project-Ko--Fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-Fi" />
   </a>
